@@ -113,6 +113,20 @@ nav button[data-t=t3].on span{color:#CCFBF1}
 #t3 .kpi.hl{border-color:#14B8A6;box-shadow:0 0 0 4px #F0FDFA,var(--sh)} #t3 .kpi.hl .lab{color:#0F766E}
 #t3 .val.good{color:#0F766E}
 #t3 .plan-range{font-size:48px}
+
+nav{grid-template-columns:repeat(4,1fr)}
+nav button[data-t=t4].on{background:#064E3B;color:#fff;box-shadow:0 4px 14px rgba(6,78,59,.35)}
+nav button[data-t=t4].on span{color:#A7F3D0}
+#stage.glory-on .band{display:none}
+#stage.glory-on nav{margin-top:18px}
+.panel.glory-panel.on{display:flex;grid-template-columns:unset;grid-template-rows:unset}
+.glory-wrap{flex:1;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:var(--sh);padding:10px 18px 8px;display:flex;align-items:center;min-width:0;min-height:0}
+.glory{width:100%;height:100%;display:block;overflow:visible}
+
+#stage.glory-on .band{display:none}
+#stage.glory-on nav{margin-top:22px}
+#stage.glory-on main{margin-top:18px}
+.glory-wrap{padding:8px 10px 4px}
 </style></head><body>
 <div id="stage">
 <header><div class="brand"><div class="mark"></div>Longevity Blueprint <span>/ Performance review</span></div>
@@ -126,7 +140,7 @@ nav button[data-t=t3].on span{color:#CCFBF1}
   <div class="hbars"><div class="hb o"><div class="t"><span>Weekly</span><b>$1,101.17</b></div><div class="tr"><i style="width:100%"></i></div></div>
   <div class="hb n"><div class="t"><span>December only</span><b>$1,028.20</b></div><div class="tr"><i style="width:93.4%"></i></div></div></div></div>
 </div>
-<nav><button data-t="t1"><b>Weekly</b><span>Nov 30 – Dec 6</span></button><button data-t="t2"><b>December only</b><span>Dec 1 – 6</span></button><button data-t="t3"><b>This week's plan</b><span>Dec 7 – 13</span></button></nav>
+<nav><button data-t="t1"><b>Weekly</b><span>Nov 30 – Dec 6</span></button><button data-t="t2"><b>December only</b><span>Dec 1 – 6</span></button><button data-t="t3"><b>This week's plan</b><span>Dec 7 – 13</span></button><button data-t="t4"><b>Oct 28 – Dec 6</b></button></nav>
 <main><section class="panel" id="t1">
 <div class="kpi"><div class="lab">Blueprint sales</div><div class="val ">10</div><div class="foot"><div class="sub">Nov 30 – Dec 7</div></div></div>
 <div class="kpi"><div class="lab">Media spend</div><div class="val ">$11,011<span class="c">.70</span></div><div class="foot"><div class="sub">Nov 30 – Dec 6</div></div></div>
@@ -147,6 +161,10 @@ nav button[data-t=t3].on span{color:#CCFBF1}
 <div class="kpi hl"><div class="lab">Cost per sale goal</div><div class="val good">&lt;$1,000</div><div class="foot"><div class="sub">Stabilize, then bring it below $1,000</div></div></div>
 <div class="kpi"><div class="lab">Sales volume</div><div class="val">~10</div><div class="foot"><div class="sub">Keep volumes about the same</div></div></div>
 <div class="kpi hl"><div class="lab">Plan cost per sale</div><div class="val">$880–$935</div><div class="foot"><div class="sub">About 10 sales on $8,800–$9,350</div></div></div>
+</section><section class="panel glory-panel" id="t4">
+<div class="glory-wrap"><svg class="glory" viewBox="0 0 1360 700" role="img" aria-label="Weekly sales and cost per sale">
+<rect x="1117.3" y="14" width="198.7" height="654" rx="28" fill="#ECFDF5"/><line x1="36" y1="330.0" x2="1324" y2="330.0" stroke="#E5E7EB" stroke-width="1.5"/><line x1="36" y1="620.0" x2="1324" y2="620.0" stroke="#E5E7EB" stroke-width="1.5"/><path d="M108.3,229.3 Q108.3,213.3 124.3,213.3 L162.3,213.3 Q178.3,213.3 178.3,229.3 L178.3,330.0 L108.3,330.0 Z" fill="#34D399"/><text x="143.3" y="197.3" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="36" font-weight="700" letter-spacing="-0.05em" fill="#065F46">5</text><text x="143.3" y="656.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="650" fill="#6B7280">Oct 28</text><rect x="323.0" y="324.0" width="70" height="6" rx="3" fill="#A7F3D0"/><text x="358.0" y="314.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="36" font-weight="700" letter-spacing="-0.05em" fill="#065F46">0</text><text x="358.0" y="656.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="650" fill="#6B7280">Nov 2</text><path d="M537.7,206.0 Q537.7,190.0 553.7,190.0 L591.7,190.0 Q607.7,190.0 607.7,206.0 L607.7,330.0 L537.7,330.0 Z" fill="#34D399"/><text x="572.7" y="174.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="36" font-weight="700" letter-spacing="-0.05em" fill="#065F46">6</text><text x="572.7" y="656.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="650" fill="#6B7280">Nov 9</text><path d="M752.3,136.0 Q752.3,120.0 768.3,120.0 L806.3,120.0 Q822.3,120.0 822.3,136.0 L822.3,330.0 L752.3,330.0 Z" fill="#34D399"/><text x="787.3" y="104.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="36" font-weight="700" letter-spacing="-0.05em" fill="#065F46">9</text><text x="787.3" y="656.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="650" fill="#6B7280">Nov 16</text><path d="M967.0,206.0 Q967.0,190.0 983.0,190.0 L1021.0,190.0 Q1037.0,190.0 1037.0,206.0 L1037.0,330.0 L967.0,330.0 Z" fill="#34D399"/><text x="1002.0" y="174.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="36" font-weight="700" letter-spacing="-0.05em" fill="#065F46">6</text><text x="1002.0" y="656.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="650" fill="#6B7280">Nov 23</text><path d="M1181.7,112.7 Q1181.7,96.7 1197.7,96.7 L1235.7,96.7 Q1251.7,96.7 1251.7,112.7 L1251.7,330.0 L1181.7,330.0 Z" fill="#047857"/><text x="1216.7" y="80.7" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="36" font-weight="700" letter-spacing="-0.05em" fill="#064E3B">10</text><text x="1216.7" y="656.0" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="650" fill="#047857">Nov 30</text><circle cx="143.3" cy="553.1" r="10" fill="#fff" stroke="#064E3B" stroke-width="3.5"/><text x="143.3" y="531.1" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="650" fill="#064E3B">$1,323</text><polyline points="572.7,427.8 787.3,523.3 1002.0,474.3 1216.7,581.5" fill="none" stroke="#6EE7B7" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" opacity=".45"/><polyline points="572.7,427.8 787.3,523.3 1002.0,474.3 1216.7,581.5" fill="none" stroke="#064E3B" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="572.7" cy="427.8" r="10" fill="#fff" stroke="#064E3B" stroke-width="3.5"/><text x="572.7" y="405.8" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="650" fill="#064E3B">$2,304</text><circle cx="787.3" cy="523.3" r="10" fill="#fff" stroke="#064E3B" stroke-width="3.5"/><text x="787.3" y="501.3" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="650" fill="#064E3B">$1,557</text><circle cx="1002.0" cy="474.3" r="10" fill="#fff" stroke="#064E3B" stroke-width="3.5"/><text x="1002.0" y="452.3" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="650" fill="#064E3B">$1,941</text><circle cx="1216.7" cy="581.5" r="13" fill="#fff" stroke="#064E3B" stroke-width="3.5"/><text x="1216.7" y="559.5" text-anchor="middle" font-family="Inter,system-ui,sans-serif" font-size="20" font-weight="650" fill="#064E3B">$1,101</text>
+</svg></div>
 </section></main>
 <footer><span id="adn"></span></footer>
 </div>
@@ -1029,14 +1047,14 @@ window.addEventListener('load',()=>document.getElementById(target).scrollIntoVie
 const st=document.getElementById('stage');
 function fit(){const s=Math.min(innerWidth/1440,innerHeight/900);st.style.transform='translate(-50%,-50%) scale('+s+')';}
 addEventListener('resize',fit);fit();
-const ids=['t1','t2','t3'];
-function show(id){if(!ids.includes(id))id='t1';document.getElementById('adn').style.display=id==='t1'?'inline':'none';document.querySelectorAll('.panel').forEach(s=>s.classList.toggle('on',s.id===id));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===id));history.replaceState(null,'','#'+id);}
+const ids=['t1','t2','t3','t4'];
+function show(id){if(!ids.includes(id))id='t1';document.getElementById('adn').style.display=id==='t1'?'inline':'none';document.querySelectorAll('.panel').forEach(s=>s.classList.toggle('on',s.id===id));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===id));document.getElementById('stage').classList.toggle('glory-on',id==='t4');history.replaceState(null,'','#'+id);}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>show(b.dataset.t));
 const ov=document.getElementById('ov');
 function openOld(){if(!ov.querySelector('iframe')){const f=document.createElement('iframe');f.srcdoc=document.getElementById('old').textContent.replace(/<\\\/script/g,'</script');ov.appendChild(f);}ov.classList.add('on');}
 document.getElementById('ea').onclick=e=>{e.preventDefault();openOld();};
 document.getElementById('cl').onclick=()=>{ov.classList.remove('on');show(location.hash.slice(1));};
-document.addEventListener('keydown',e=>{if(ov.classList.contains('on'))return;const i=Math.max(0,ids.indexOf(location.hash.slice(1)));if(e.key==='ArrowRight')show(ids[Math.min(2,i+1)]);if(e.key==='ArrowLeft')show(ids[Math.max(0,i-1)]);});
+document.addEventListener('keydown',e=>{if(ov.classList.contains('on'))return;const i=Math.max(0,ids.indexOf(location.hash.slice(1)));if(e.key==='ArrowRight')show(ids[Math.min(3,i+1)]);if(e.key==='ArrowLeft')show(ids[Math.max(0,i-1)]);});
 addEventListener('hashchange',()=>{if(location.hash==='#earlier')openOld();else show(location.hash.slice(1));});
 if(location.hash==='#earlier')openOld(); show(location.hash.slice(1));
 </script></body></html>
