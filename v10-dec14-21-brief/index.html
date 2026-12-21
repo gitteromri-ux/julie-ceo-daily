@@ -122,6 +122,59 @@ nav button[data-t=t8].on{color:#3B071F;background:linear-gradient(180deg,#F9A8D4
  .disc .lead{font-size:30px}
  .disc ul{gap:12px}
 }
+
+/* discussion redesign */
+.dx{display:flex;flex-direction:column;gap:16px;margin-top:6px}
+.dxc{position:relative;border-radius:24px;padding:24px 22px 22px;overflow:hidden;background:linear-gradient(165deg,rgba(255,255,255,.055),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.10);box-shadow:0 18px 44px -26px rgba(0,0,0,.85), inset 0 1px 0 rgba(255,255,255,.07)}
+.dxc:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--ac);box-shadow:0 0 22px var(--ac)}
+.dxc:after{content:"";position:absolute;right:-80px;top:-90px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,var(--glow),transparent 68%);pointer-events:none}
+.dxc.g{--ac:#34D399;--glow:rgba(16,185,129,.22);--soft:#A7F3D0}
+.dxc.a{--ac:#F59E0B;--glow:rgba(245,158,11,.20);--soft:#FCD34D}
+.dxc.p{--ac:#EC4899;--glow:rgba(236,72,153,.22);--soft:#F9A8D4}
+.dxh{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.10);position:relative}
+.dxn{font-size:18px;font-weight:800;letter-spacing:.08em;color:var(--ac)}
+.dxc h2{font-size:clamp(27px,7vw,34px);font-weight:780;letter-spacing:-.03em;line-height:1.08;color:#fff}
+.hero{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin:20px 0 4px;position:relative}
+.hero .big{font-size:clamp(52px,14vw,76px);font-weight:800;letter-spacing:-.05em;line-height:.95;color:#fff}
+.hero .big em{font-style:normal;font-size:.42em;font-weight:680;letter-spacing:-.02em;color:var(--soft);margin-left:6px}
+.cond{margin-top:14px;font-size:clamp(19px,5vw,22px);line-height:1.35;color:#DCE7E1;position:relative}
+.cond b{color:var(--soft);font-weight:740}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:20px 0 6px;border-top:0;position:relative}
+.stat{padding:4px 12px 4px 0;border-right:1px solid rgba(255,255,255,.10)}
+.stat+.stat{padding-left:14px}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:clamp(32px,8.6vw,46px);font-weight:800;letter-spacing:-.045em;line-height:1;color:var(--soft)}
+.stat span{display:block;margin-top:6px;font-size:clamp(14px,3.7vw,16px);font-weight:600;color:#C9D6D0;line-height:1.25}
+.rows{display:grid;grid-template-columns:1fr;margin-top:14px;position:relative}
+.row{display:grid;grid-template-columns:1fr;gap:3px;padding:13px 0;border-top:1px solid rgba(255,255,255,.10)}
+.row .k{font-size:15px;font-weight:780;letter-spacing:.06em;text-transform:uppercase;color:var(--ac)}
+.row .v{font-size:clamp(19px,5vw,22px);line-height:1.34;font-weight:520;color:#F4F7F5}
+.row .v b{font-weight:760;color:#fff}
+.goal{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin:20px 0 4px;position:relative}
+.goal .big{font-size:clamp(46px,12vw,68px);font-weight:800;letter-spacing:-.05em;line-height:.95;color:var(--soft)}
+.goal .txt{font-size:clamp(19px,5vw,22px);line-height:1.32;color:#E6EEEA;max-width:520px}
+.opts{display:grid;grid-template-columns:1fr;gap:12px;margin-top:18px;position:relative}
+.opt{border-radius:18px;padding:18px 18px 16px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.10)}
+.opt .ok{font-size:15px;font-weight:780;letter-spacing:.06em;text-transform:uppercase;color:var(--ac)}
+.opt h3{font-size:clamp(22px,5.8vw,26px);font-weight:760;letter-spacing:-.02em;color:#fff;margin:4px 0 12px}
+.opt ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.opt li{font-size:clamp(18px,4.8vw,21px);line-height:1.34;color:#F1F5F3;padding-left:18px;position:relative}
+.opt li:before{content:"";position:absolute;left:0;top:.52em;width:8px;height:8px;border-radius:50%;background:var(--ac)}
+.opt li b{color:#fff;font-weight:760}
+@media(min-width:760px){
+ .dx{gap:22px;margin-top:10px}
+ .dxc{padding:34px 40px 32px}
+ .dxc h2{font-size:42px}
+ .dxn{font-size:20px}
+ .rows{grid-template-columns:1fr}
+ .row{grid-template-columns:170px 1fr;gap:18px;align-items:baseline;padding:16px 0}
+ .row.wide{grid-column:1 / -1}
+ .row .k{font-size:16px}
+ .row .v{font-size:23px}
+ .opts{grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+ .opt{padding:24px 26px 22px}
+ .cond{font-size:24px}
+}
 </style></head><body>
 <div class="wrap">
 <header><div class="mark"></div><div class="brand">Longevity Blueprint</div></header>
@@ -131,24 +184,42 @@ nav button[data-t=t8].on{color:#3B071F;background:linear-gradient(180deg,#F9A8D4
 <style>@media(max-width:759px){[data-p="t1"] .split>div,[data-p="t2"] .split>div{flex-basis:100%}}</style><section class="panel on" data-p="t2"><div class="grid"><div class="card neon-g wide"><div class="lab">Blueprint sales</div><div class="num">7</div><div class="chips"><span class="chip p">E-commerce 6</span><span class="chip">Sales rep 1</span></div><div class="sub">Dec 14 – Dec 21, all channels</div></div><div class="card glass wide"><div class="lab">Share of signups Dec 14 – Dec 21</div><div class="split"><div><div class="pc e">86%</div><div class="who e">E-commerce <span>· 6 sales</span></div></div><div><div class="pc r">14%</div><div class="who r">Sales rep <span>· 1 sale</span></div></div></div><div class="sbar"><i class="e" style="width:85.7%"></i><i class="r"></i></div></div><div class="card amber"><div class="lab">Media spend (net)</div><div class="num">$7,158<small>.32</small></div><div class="sub">Meta e-commerce campaigns</div></div><div class="card navy"><div class="lab">Marginal cost per sale</div><div class="num">$1,022<small>.62</small></div><div class="sub">Media spend ÷ Blueprint sales</div></div><div class="card white"><div class="lab">Add to cart</div><div class="num">27</div><div class="sub">Dec 14 – Dec 21</div></div><div class="card teal"><div class="lab">Checkouts</div><div class="ckrow"><div class="num">12</div><div class="ckp"><b>50%</b><span>purchased</span></div></div><div class="sub">6 e-commerce ÷ 12 checkouts · Dec 14 – Dec 21</div></div><div class="card white"><div class="lab">Cost per sale</div><div class="num">$1,022<small>.62</small></div><div class="sub">Spend ÷ 7 sales</div></div></div></section>
 
 
-<section class="panel" data-p="t8"><div class="disc">
-<div class="card neon-g"><div class="dh"><div class="dn">1</div><h2>Next week budget</h2></div><ul>
-<li>Continue the e-commerce funnel at <b>$6,000 per week</b></li>
-<li>Keep this spend <b>as long as cost per sale stays at current levels</b></li>
+<section class="panel" data-p="t8"><div class="dx">
+<div class="dxc g">
+<div class="dxh"><span class="dxn">01</span><h2>Next week budget</h2></div>
+<div class="hero"><div class="big">$6,000<em>/ week</em></div></div>
+<div class="cond">Continue the e-commerce funnel. <b>Keep this spend as long as cost per sale stays at current levels.</b></div>
+</div>
+<div class="dxc a">
+<div class="dxh"><span class="dxn">02</span><h2>1-on-1 Add-On Power Sessions</h2></div>
+<div class="stats">
+<div class="stat"><b>15 min</b><span>1-on-1 instructor session</span></div>
+<div class="stat"><b>6–10</b><span>sessions per course</span></div>
+<div class="stat"><b>2×</b><span>pricing vs. teacher's cost</span></div>
+</div>
+<div class="rows">
+<div class="row"><div class="k">Sales channel</div><div class="v">Sold as an <b>upsell by the sales team</b> in Step 1</div></div>
+<div class="row"><div class="k">Format</div><div class="v"><b>Open sessions tailored</b> to each student, set with Courtney, while we collect data on where students need help most</div></div>
+<div class="row"><div class="k">Flexibility</div><div class="v">Students can book a <b>double session</b> if they need more than 15 minutes</div></div>
+<div class="row wide"><div class="k">Platform</div><div class="v">All bookings and communication go through <b>eTeacher platforms</b> (WhatsApp, LMS, our channels), including direct contact with the instructor</div></div>
+</div>
+</div>
+<div class="dxc p">
+<div class="dxh"><span class="dxn">03</span><h2>Additional course offerings</h2></div>
+<div class="goal"><div class="big">30–40</div><div class="txt"><b>students a month</b> need a next step when Blueprint ends</div></div>
+<div class="opts">
+<div class="opt"><div class="ok">Option A</div><h3>Shorter e-commerce course</h3><ul>
+<li>About <b>12 weeks</b> instead of 18</li>
+<li>About <b>10 built-in 1-on-1 Power Sessions</b></li>
+<li>Sold through e-commerce at about <b>$900</b>, in <b>4–5 payments</b></li>
+<li>Keeps the e-commerce funnel running</li>
 </ul></div>
-<div class="card amber"><div class="dh"><div class="dn">2</div><h2>1-on-1 Add-On Power Sessions</h2></div>
-<div class="lead">15-minute 1-on-1 instructor sessions · 6–10 sessions per course</div><ul>
-<li><b>Pricing:</b> 2× the teacher's cost</li>
-<li><b>Sales:</b> sold as an upsell by the sales team in Step 1</li>
-<li><b>Format:</b> open sessions tailored to each student, set with Courtney, while we collect data on where students need help most</li>
-<li><b>Flexibility:</b> students can book a <b>double session</b> if they need more than 15 minutes</li>
-<li><b>Platform:</b> all bookings and communication go through <b>eTeacher platforms</b> (WhatsApp, LMS, our channels), including direct contact with the instructor</li>
+<div class="opt"><div class="ok">Option B</div><h3>Additional follow-on courses</h3><ul>
+<li>Choose the best follow-on offering</li>
+<li>Students who get 1-on-1 sessions <b>stay with eTeacher</b> instead of continuing privately with the instructor</li>
 </ul></div>
-<div class="card navy"><div class="dh"><div class="dn">3</div><h2>Additional course offerings</h2></div><ul>
-<li><b>Goal:</b> a next step for our <b>30–40 students a month</b> when Blueprint ends</li>
-<li><b>Option:</b> a shorter course, about <b>12 weeks</b> instead of 18, with about <b>10 built-in 1-on-1 Power Sessions</b>, sold through e-commerce at about <b>$900</b> in <b>4–5 payments</b>, to keep the funnel running</li>
-<li><b>Decision:</b> choose the best follow-on offering, so students who get 1-on-1 sessions <b>stay with eTeacher</b> instead of continuing privately with the instructor</li>
-</ul></div>
+</div>
+</div>
 </div></section>
 </main>
 
